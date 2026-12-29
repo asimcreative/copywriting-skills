@@ -1,0 +1,16 @@
+{
+  "name": "copywriting-skills",
+  "description": "Copywriting: landing pages, headlines, calls to action, product descriptions and clear, honest marketing copy. 17 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "copywriting-skills",
+      "source": "./",
+      "description": "Copywriting: landing pages, headlines, calls to action, product descriptions and clear, honest marketing copy. 17 skills.",
+      "category": "productivity"
+    }
+  ]
+}

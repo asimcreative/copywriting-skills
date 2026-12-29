@@ -1,0 +1,84 @@
+{
+  "name": "copywriting-skills",
+  "title": "Copywriting Skills",
+  "headline": "copywriting: landing pages, headlines, calls to action, product descriptions and clear, honest marketing copy",
+  "description": "Copywriting agent skills: landing pages, headlines, CTAs and UX copy",
+  "intro": "Copywriting Skills is a free, open-source collection of 17 agent skills for copywriting: copy briefs, customer research, value propositions, headlines, landing page copy, product descriptions, calls to action, pricing pages, UX microcopy, meta descriptions, A/B tests and clarity edits. Each skill is a SKILL.md file that teaches an AI agent the questions to ask, the order of work, the traps and the checks for one copywriting job, and it never invents testimonials, numbers or guarantees. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For freelance copywriters, marketers, founders and small business owners who write their own pages, and for anyone who wants an agent to ask the right questions before it writes. You get skills that start from a real brief and real customer words, write pages section by section, turn features into benefits, answer objections honestly, check every claim for proof, and edit for clarity without flattening the brand voice. The skills never invent testimonials, numbers or guarantees, and they hand drafts back to you instead of publishing them.",
+  "accent": "#7a2e1d",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "copywriting",
+    "content-writing",
+    "landing-page",
+    "headlines",
+    "call-to-action",
+    "product-descriptions",
+    "ux-writing",
+    "microcopy",
+    "conversion-copywriting",
+    "value-proposition",
+    "marketing",
+    "content-marketing",
+    "seo",
+    "ab-testing",
+    "case-studies"
+  ],
+  "tryFirst": [
+    {
+      "problem": "I need a landing page for my product and don't know where to start.",
+      "skill": "landing-page-copy"
+    },
+    {
+      "problem": "My headline is boring and nobody scrolls past it.",
+      "skill": "headline-writer"
+    },
+    {
+      "problem": "People visit my page but don't sign up. What's wrong with it?",
+      "skill": "landing-page-copy-audit"
+    },
+    {
+      "problem": "Our features list reads like a spec sheet. Why would anyone care?",
+      "skill": "features-to-benefits"
+    },
+    {
+      "problem": "I have a spreadsheet of products and need descriptions for all of them.",
+      "skill": "product-description-writer"
+    },
+    {
+      "problem": "Can we really say we are the best and fastest?",
+      "skill": "claims-and-proof-check"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between a feature and a benefit in copywriting?",
+      "a": "A feature is what the product is or does, such as nightly bank sync. A benefit is what that changes for the reader, such as numbers that are right when a client asks for a quote. Strong copy usually leads with the benefit and gives the feature as the reason to believe it."
+    },
+    {
+      "q": "How long should a landing page be?",
+      "a": "As long as the reader needs to make the decision. A free signup from a warm ad can work with a short page, while an expensive or unfamiliar purchase needs more sections for proof, objections and the offer. List what the reader must believe before acting, and give each belief a section."
+    },
+    {
+      "q": "What makes a good call to action?",
+      "a": "A good call to action starts with a verb, says what the reader gets, and matches what actually happens after the click. A short line near the button that removes one fear, such as whether a card is needed, helps if it is true."
+    },
+    {
+      "q": "Can AI write good marketing copy?",
+      "a": "An AI agent can draft fast and give many options, but the copy is only as good as the brief, the customer research and the facts it is given. These skills make the agent ask for the reader, the offer and the proof first, refuse to invent claims, and hand the draft back for a person to check and publish."
+    },
+    {
+      "q": "Can I use customer reviews as testimonials on my website?",
+      "a": "Use only real reviews, do not change their meaning, and get the customer's permission before featuring their name or words in marketing. Rules on endorsements and disclosure of paid or gifted reviews differ by country, so check your advertising regulator's guidance."
+    },
+    {
+      "q": "How long should a meta description be?",
+      "a": "There is no fixed character limit, because search engines cut snippets by display width and may rewrite them. Put the most important words first, make the opening make sense on its own, and check the length in a current preview tool."
+    }
+  ]
+}

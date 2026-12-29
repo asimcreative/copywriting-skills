@@ -1,0 +1,22 @@
+{
+  "name": "copywriting-skills",
+  "version": "1.0.0",
+  "description": "Copywriting: landing pages, headlines, calls to action, product descriptions and clear, honest marketing copy. 17 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/copywriting-skills/",
+  "repository": "https://github.com/asimcreative/copywriting-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "copywriting",
+    "content-writing",
+    "landing-page"
+  ]
+}
